@@ -1,0 +1,19 @@
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\bin\Debug\net8.0-windows\Calendar with GUI.exe
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\bin\Debug\net8.0-windows\Calendar with GUI.deps.json
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\bin\Debug\net8.0-windows\Calendar with GUI.runtimeconfig.json
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\bin\Debug\net8.0-windows\Calendar with GUI.dll
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\bin\Debug\net8.0-windows\Calendar with GUI.pdb
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\Calendar_with_GUI.AddEntryForm.resources
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\Calendar_with_GUI.CalendarForm.resources
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\Calendar_with_GUI.cellEntryDisplay.resources
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\Calendar with GUI.csproj.GenerateResource.cache
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\Calendar with GUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\Calendar with GUI.AssemblyInfoInputs.cache
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\Calendar with GUI.AssemblyInfo.cs
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\Calendar with GUI.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\Calendar with GUI.dll
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\refint\Calendar with GUI.dll
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\Calendar with GUI.pdb
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\Calendar with GUI.genruntimeconfig.cache
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\ref\Calendar with GUI.dll
+C:\Users\Lenovo\OneDrive - Sheffield Hallam University\repo\Calendar with GUI\Calendar with GUI\obj\Debug\net8.0-windows\Calendar_with_GUI.ConfirmDeleteForm.resources

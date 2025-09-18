@@ -1,0 +1,23 @@
+test|2024|11|19|2024|11|19|00:00|00:00|False|True| N/A |0
+test56|2024|11|19|2024|11|19|00:00|23:59|True|True| N/A |0
+test67|2024|11|15|2024|11|15|00:00|23:59|True|True| N/A |0
+test100|2024|11|8|2024|11|8|00:00|23:59|True|True| N/A |0
+test122|2024|11|23|2024|11|23|00:00|23:59|True|True| N/A |0
+test30|2024|11|23|2024|11|23|00:00|23:59|True|True| N/A |0
+eghtrgerfasg12|2024|11|20|2024|11|20|00:00|23:59|True|True| N/A |0
+test23|2024|11|2|2024|11|2|00:00|23:59|True|True| N/A |0
+aaaaaaaaaaaaa|2024|11|1|2024|11|1|00:00|23:59|True|True| N/A |0
+ohohoghof|2024|12|14|2024|12|14|00:00|23:59|True|True| N/A |0
+wertyrdssaaa|2024|11|7|2024|11|7|00:00|23:59|True|True| N/A |-12
+test4|2024|11|1|2024|11|1|00:00|23:59|True|True|4|0
+olipsissesedseses test1 weeraW|2024|11|21|2024|11|21|00:00|23:59|True|True| N/A |0
+test21111111111111111111111111|2024|11|21|2024|11|21|00:00|23:59|True|True| N/A |0
+spriggsy|2024|11|21|2024|11|21|00:00|23:59|True|True| N/A |0
+Doctors|2024|12|5|2024|12|5|00:00|23:59|True|True|Sheffield|0
+Christmas day|2024|12|25|2024|12|25|00:00|23:59|True|True|weasrdtfygujghfgfddsafsgfdhggfbsvdcsas444444444444|-12
+St Stephens Day|2024|12|26|2024|12|26|00:00|23:59|True|True|4r3terwarfesgrsfdzvbdxxzc|-12
+Christmas Eve|2024|12|24|2024|12|24|00:00|23:59|True|True| N/A |-12
+testqaw\zesxrdctfyvg|2024|12|3|2024|12|3|00:00|23:59|True|True|awrgtarfwrd|0
+waesrdfghjkhgfdsa|2024|12|12|2024|12|12|00:00|23:59|True|True| N/A |0
+gffg|2024|12|10|2024|12|10|00:00|23:59|True|True| N/A |0
+reesgrydhtujfyik|2024|12|13|2024|12|13|00:00|23:59|True|True| N/A |0
